@@ -1,0 +1,13 @@
+{
+  "default": {
+    "requireModule": ["tsx"],
+    "require": ["features/**/*.ts"],
+    "format": [
+      "summary",
+      "allure-cucumberjs/reporter:allure-results-cucumber/dummy.txt"
+    ],
+    "formatOptions": {
+      "resultsDir": "allure-results-cucumber"
+    }
+  }
+}

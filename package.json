@@ -1,0 +1,32 @@
+{
+  "name": "playwrighttypescriptframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "Allure": "node -e \"require('fs').rmSync('allure-results', { recursive: true, force: true })\" && npx playwright test --reporter=line,allure-playwright & npx allure generate ./allure-results --clean",
+    "webTests": "npx playwright test --grep @web",
+    "APITests": "npx playwright test --grep @API",
+    "SafariNewConfig": "npx playwright test --config playwright.config1.ts --project=safari",
+    "chromeNewConfig": "npx playwright test --config playwright.config1.ts --project=chrome",
+    "firefoxNewConfig": "npx playwright test --config playwright.config1.ts --project=firefox",
+    "cucumberRegression": "npx cucumber-js --tags \"@Regression or @Validation\" --retry 1 --exit & npx allure awesome ./allure-results-cucumber --output ./allure-report-cucumber --single-file"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "allure": "^3.33.0",
+    "allure-cucumberjs": "^3.15.0",
+    "allure-playwright": "^3.15.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "exceljs": "^4.4.0"
+  }
+}
