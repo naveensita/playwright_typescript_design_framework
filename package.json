@@ -16,6 +16,8 @@
   "keywords": [],
   "type": "commonjs",
   "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.11",
     "allure": "^3.33.0",

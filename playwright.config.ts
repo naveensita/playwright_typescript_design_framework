@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 
-const config = ({
+export default defineConfig ({
   testDir: './tests',
   retries:1,
   workers: 6,
@@ -23,4 +23,3 @@ const config = ({
   },
 
 });
-export default config;
