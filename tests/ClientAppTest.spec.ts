@@ -81,7 +81,7 @@ customtest(`@web Client App End to End test`, async ({ page, testDataForOrder })
 
         //Navigate to login page
         await clientAppLoginPage.navigateTOLoginPage(url);
-        //Login
+        //Login to application
         await clientAppLoginPage.validLogin(testDataForOrder.username, testDataForOrder.password);
         //Get product names
         await clientAppDashboardPage.getAllProductNames();
