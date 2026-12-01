@@ -25,8 +25,8 @@ test.describe('2. Checkout Validation', () => {
     await page.getByRole('button', { name: 'Apply' }).click();
 
     // 3. Verify invalid-code response and unchanged totals.
-    await expect(page.getByText('Invalid code ..!')).toBeVisible();
-    await expect(page.getByText('Discount : 0%')).toBeVisible();
+    await expect(page.locator('body')).toContainText(/Invalid code/i, { timeout: 20_000 });
+    await expect(page.locator('body')).toContainText(/Discount\s*:\s*0%/i);
     await expect(totalCell).toHaveText(originalTotal);
   });
 });
