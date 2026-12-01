@@ -1,0 +1,37 @@
+- generic [ref=e391]:
+  - banner [ref=e392]:
+    - generic [ref=e393]:
+      - generic [ref=e394]: GREENKART
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e395] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e396] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+  - generic [ref=e398]:
+    - table [ref=e399]:
+      - rowgroup [ref=e400]:
+        - row [ref=e401]:
+          - cell "#" [ref=e402]
+          - cell "Product Name" [ref=e403]
+          - cell "Quantiry" [ref=e404]
+          - cell "Price" [ref=e405]
+          - cell "Total" [ref=e406]
+      - rowgroup [ref=e407]:
+        - row [ref=e408]:
+          - cell [ref=e409]
+          - cell [ref=e411]:
+            - paragraph [ref=e412]: Apple - 1 Kg
+          - cell [ref=e413]:
+            - paragraph [ref=e414]: "2"
+          - cell [ref=e415]:
+            - paragraph [ref=e416]: "72"
+          - cell [ref=e417]:
+            - paragraph [ref=e418]: "144"
+    - generic [ref=e419]:
+      - generic [ref=e420]:
+        - textbox "Enter promo code" [ref=e421]: INVALIDCODE
+        - button "Applying ..." [active] [ref=e425] [cursor=pointer]
+        - text: Empty code ..!
+      - text: "No. of Items : 1 Total Amount :"
+      - generic [ref=e423]: "144"
+      - text: "Discount : 0%Total After Discount : 144"
+      - button "Place Order" [ref=e424] [cursor=pointer]

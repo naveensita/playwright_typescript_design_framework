@@ -1,0 +1,378 @@
+- generic [ref=e1138]:
+  - banner [ref=e1139]:
+    - generic [ref=e1140]:
+      - generic [ref=e1141]: GREENKART
+      - generic [ref=e1143]:
+        - searchbox "Search for Vegetables and Fruits" [ref=e1144]
+        - button [ref=e1145] [cursor=pointer]
+      - generic [ref=e1146]:
+        - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e1147] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/hyd-qa-summit
+        - link "Top Deals" [ref=e1148] [cursor=pointer]:
+          - /url: "#/offers"
+        - link "Flight Booking" [ref=e1149] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/dropdownsPractise/
+        - table [ref=e1151]:
+          - rowgroup [ref=e1152]:
+            - row [ref=e1500]:
+              - cell "Items" [ref=e1154]
+              - cell ":" [ref=e1155]
+              - cell [ref=e1501]:
+                - strong [ref=e1157]: "1"
+            - row [ref=e1502]:
+              - cell "Price" [ref=e1159]
+              - cell ":" [ref=e1160]
+              - cell [ref=e1503]:
+                - strong [ref=e1162]: "72"
+        - link [active] [ref=e1163] [cursor=pointer]:
+          - /url: "#"
+          - img "Cart" [ref=e1164]
+        - generic [ref=e1505]:
+          - list [ref=e1508]:
+            - listitem [ref=e1509]:
+              - generic [ref=e1511]:
+                - paragraph [ref=e1512]: Apple - 1 Kg
+                - paragraph [ref=e1513]: ₹ 72
+              - generic [ref=e1514]:
+                - paragraph [ref=e1515]: 1 No.
+                - paragraph [ref=e1516]: ₹ 72
+              - link "×" [ref=e1517] [cursor=pointer]:
+                - /url: "#"
+          - button "PROCEED TO CHECKOUT" [ref=e1521] [cursor=pointer]
+  - generic [ref=e1166]:
+    - generic [ref=e1167]:
+      - img "Brocolli - 1 Kg" [ref=e1169]
+      - heading "Brocolli - 1 Kg" [level=4] [ref=e1170]
+      - paragraph [ref=e1171]: ₹ 120
+      - generic [ref=e1172]:
+        - link "–" [ref=e1173] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1174]: "1"
+        - link "+" [ref=e1175] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1177] [cursor=pointer]
+    - generic [ref=e1178]:
+      - img "Cauliflower - 1 Kg" [ref=e1180]
+      - heading "Cauliflower - 1 Kg" [level=4] [ref=e1181]
+      - paragraph [ref=e1182]: ₹ 60
+      - generic [ref=e1183]:
+        - link "–" [ref=e1184] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1185]: "1"
+        - link "+" [ref=e1186] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1188] [cursor=pointer]
+    - generic [ref=e1189]:
+      - img "Cucumber - 1 Kg" [ref=e1191]
+      - heading "Cucumber - 1 Kg" [level=4] [ref=e1192]
+      - paragraph [ref=e1193]: ₹ 48
+      - generic [ref=e1194]:
+        - link "–" [ref=e1195] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1196]: "1"
+        - link "+" [ref=e1197] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1199] [cursor=pointer]
+    - generic [ref=e1200]:
+      - img "Beetroot - 1 Kg" [ref=e1202]
+      - heading "Beetroot - 1 Kg" [level=4] [ref=e1203]
+      - paragraph [ref=e1204]: ₹ 32
+      - generic [ref=e1205]:
+        - link "–" [ref=e1206] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1207]: "1"
+        - link "+" [ref=e1208] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1210] [cursor=pointer]
+    - generic [ref=e1211]:
+      - img "Carrot - 1 Kg" [ref=e1213]
+      - heading "Carrot - 1 Kg" [level=4] [ref=e1214]
+      - paragraph [ref=e1215]: ₹ 56
+      - generic [ref=e1216]:
+        - link "–" [ref=e1217] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1218]: "1"
+        - link "+" [ref=e1219] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1221] [cursor=pointer]
+    - generic [ref=e1222]:
+      - img "Tomato - 1 Kg" [ref=e1224]
+      - heading "Tomato - 1 Kg" [level=4] [ref=e1225]
+      - paragraph [ref=e1226]: ₹ 16
+      - generic [ref=e1227]:
+        - link "–" [ref=e1228] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1229]: "1"
+        - link "+" [ref=e1230] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1232] [cursor=pointer]
+    - generic [ref=e1233]:
+      - img "Beans - 1 Kg" [ref=e1235]
+      - heading "Beans - 1 Kg" [level=4] [ref=e1236]
+      - paragraph [ref=e1237]: ₹ 82
+      - generic [ref=e1238]:
+        - link "–" [ref=e1239] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1240]: "1"
+        - link "+" [ref=e1241] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1243] [cursor=pointer]
+    - generic [ref=e1244]:
+      - img "Brinjal - 1 Kg" [ref=e1246]
+      - heading "Brinjal - 1 Kg" [level=4] [ref=e1247]
+      - paragraph [ref=e1248]: ₹ 35
+      - generic [ref=e1249]:
+        - link "–" [ref=e1250] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1251]: "1"
+        - link "+" [ref=e1252] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1254] [cursor=pointer]
+    - generic [ref=e1255]:
+      - img "Capsicum" [ref=e1257]
+      - heading "Capsicum" [level=4] [ref=e1258]
+      - paragraph [ref=e1259]: ₹ 60
+      - generic [ref=e1260]:
+        - link "–" [ref=e1261] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1262]: "1"
+        - link "+" [ref=e1263] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1265] [cursor=pointer]
+    - generic [ref=e1266]:
+      - img "Mushroom - 1 Kg" [ref=e1268]
+      - heading "Mushroom - 1 Kg" [level=4] [ref=e1269]
+      - paragraph [ref=e1270]: ₹ 75
+      - generic [ref=e1271]:
+        - link "–" [ref=e1272] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1273]: "1"
+        - link "+" [ref=e1274] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1276] [cursor=pointer]
+    - generic [ref=e1277]:
+      - img "Potato - 1 Kg" [ref=e1279]
+      - heading "Potato - 1 Kg" [level=4] [ref=e1280]
+      - paragraph [ref=e1281]: ₹ 22
+      - generic [ref=e1282]:
+        - link "–" [ref=e1283] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1284]: "1"
+        - link "+" [ref=e1285] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1287] [cursor=pointer]
+    - generic [ref=e1288]:
+      - img "Pumpkin - 1 Kg" [ref=e1290]
+      - heading "Pumpkin - 1 Kg" [level=4] [ref=e1291]
+      - paragraph [ref=e1292]: ₹ 48
+      - generic [ref=e1293]:
+        - link "–" [ref=e1294] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1295]: "1"
+        - link "+" [ref=e1296] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1298] [cursor=pointer]
+    - generic [ref=e1299]:
+      - img "Corn - 1 Kg" [ref=e1301]
+      - heading "Corn - 1 Kg" [level=4] [ref=e1302]
+      - paragraph [ref=e1303]: ₹ 75
+      - generic [ref=e1304]:
+        - link "–" [ref=e1305] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1306]: "1"
+        - link "+" [ref=e1307] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1309] [cursor=pointer]
+    - generic [ref=e1310]:
+      - img "Onion - 1 Kg" [ref=e1312]
+      - heading "Onion - 1 Kg" [level=4] [ref=e1313]
+      - paragraph [ref=e1314]: ₹ 16
+      - generic [ref=e1315]:
+        - link "–" [ref=e1316] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1317]: "1"
+        - link "+" [ref=e1318] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1320] [cursor=pointer]
+    - generic [ref=e1321]:
+      - img "Apple - 1 Kg" [ref=e1323]
+      - heading "Apple - 1 Kg" [level=4] [ref=e1324]
+      - paragraph [ref=e1325]: ₹ 72
+      - generic [ref=e1326]:
+        - link "–" [ref=e1327] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1328]: "1"
+        - link "+" [ref=e1329] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1522] [cursor=pointer]
+    - generic [ref=e1332]:
+      - img "Banana - 1 Kg" [ref=e1334]
+      - heading "Banana - 1 Kg" [level=4] [ref=e1335]
+      - paragraph [ref=e1336]: ₹ 45
+      - generic [ref=e1337]:
+        - link "–" [ref=e1338] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1339]: "1"
+        - link "+" [ref=e1340] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1342] [cursor=pointer]
+    - generic [ref=e1343]:
+      - img "Grapes - 1 Kg" [ref=e1345]
+      - heading "Grapes - 1 Kg" [level=4] [ref=e1346]
+      - paragraph [ref=e1347]: ₹ 60
+      - generic [ref=e1348]:
+        - link "–" [ref=e1349] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1350]: "1"
+        - link "+" [ref=e1351] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1353] [cursor=pointer]
+    - generic [ref=e1354]:
+      - img "Mango - 1 Kg" [ref=e1356]
+      - heading "Mango - 1 Kg" [level=4] [ref=e1357]
+      - paragraph [ref=e1358]: ₹ 75
+      - generic [ref=e1359]:
+        - link "–" [ref=e1360] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1361]: "1"
+        - link "+" [ref=e1362] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1364] [cursor=pointer]
+    - generic [ref=e1365]:
+      - img "Musk Melon - 1 Kg" [ref=e1367]
+      - heading "Musk Melon - 1 Kg" [level=4] [ref=e1368]
+      - paragraph [ref=e1369]: ₹ 36
+      - generic [ref=e1370]:
+        - link "–" [ref=e1371] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1372]: "1"
+        - link "+" [ref=e1373] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1375] [cursor=pointer]
+    - generic [ref=e1376]:
+      - img "Orange - 1 Kg" [ref=e1378]
+      - heading "Orange - 1 Kg" [level=4] [ref=e1379]
+      - paragraph [ref=e1380]: ₹ 75
+      - generic [ref=e1381]:
+        - link "–" [ref=e1382] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1383]: "1"
+        - link "+" [ref=e1384] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1386] [cursor=pointer]
+    - generic [ref=e1387]:
+      - img "Pears - 1 Kg" [ref=e1389]
+      - heading "Pears - 1 Kg" [level=4] [ref=e1390]
+      - paragraph [ref=e1391]: ₹ 69
+      - generic [ref=e1392]:
+        - link "–" [ref=e1393] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1394]: "1"
+        - link "+" [ref=e1395] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1397] [cursor=pointer]
+    - generic [ref=e1398]:
+      - img "Pomegranate - 1 Kg" [ref=e1400]
+      - heading "Pomegranate - 1 Kg" [level=4] [ref=e1401]
+      - paragraph [ref=e1402]: ₹ 95
+      - generic [ref=e1403]:
+        - link "–" [ref=e1404] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1405]: "1"
+        - link "+" [ref=e1406] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1408] [cursor=pointer]
+    - generic [ref=e1409]:
+      - img "Raspberry - 1/4 Kg" [ref=e1411]
+      - heading "Raspberry - 1/4 Kg" [level=4] [ref=e1412]
+      - paragraph [ref=e1413]: ₹ 160
+      - generic [ref=e1414]:
+        - link "–" [ref=e1415] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1416]: "1"
+        - link "+" [ref=e1417] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1419] [cursor=pointer]
+    - generic [ref=e1420]:
+      - img "Strawberry - 1/4 Kg" [ref=e1422]
+      - heading "Strawberry - 1/4 Kg" [level=4] [ref=e1423]
+      - paragraph [ref=e1424]: ₹ 180
+      - generic [ref=e1425]:
+        - link "–" [ref=e1426] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1427]: "1"
+        - link "+" [ref=e1428] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1430] [cursor=pointer]
+    - generic [ref=e1431]:
+      - img "Water Melon - 1 Kg" [ref=e1433]
+      - heading "Water Melon - 1 Kg" [level=4] [ref=e1434]
+      - paragraph [ref=e1435]: ₹ 28
+      - generic [ref=e1436]:
+        - link "–" [ref=e1437] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1438]: "1"
+        - link "+" [ref=e1439] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1441] [cursor=pointer]
+    - generic [ref=e1442]:
+      - img "Almonds - 1/4 Kg" [ref=e1444]
+      - heading "Almonds - 1/4 Kg" [level=4] [ref=e1445]
+      - paragraph [ref=e1446]: ₹ 200
+      - generic [ref=e1447]:
+        - link "–" [ref=e1448] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1449]: "1"
+        - link "+" [ref=e1450] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1452] [cursor=pointer]
+    - generic [ref=e1453]:
+      - img "Pista - 1/4 Kg" [ref=e1455]
+      - heading "Pista - 1/4 Kg" [level=4] [ref=e1456]
+      - paragraph [ref=e1457]: ₹ 190
+      - generic [ref=e1458]:
+        - link "–" [ref=e1459] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1460]: "1"
+        - link "+" [ref=e1461] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1463] [cursor=pointer]
+    - generic [ref=e1464]:
+      - img "Nuts Mixture - 1 Kg" [ref=e1466]
+      - heading "Nuts Mixture - 1 Kg" [level=4] [ref=e1467]
+      - paragraph [ref=e1468]: ₹ 950
+      - generic [ref=e1469]:
+        - link "–" [ref=e1470] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1471]: "1"
+        - link "+" [ref=e1472] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1474] [cursor=pointer]
+    - generic [ref=e1475]:
+      - img "Cashews - 1 Kg" [ref=e1477]
+      - heading "Cashews - 1 Kg" [level=4] [ref=e1478]
+      - paragraph [ref=e1479]: ₹ 650
+      - generic [ref=e1480]:
+        - link "–" [ref=e1481] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1482]: "1"
+        - link "+" [ref=e1483] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1485] [cursor=pointer]
+    - generic [ref=e1486]:
+      - img "Walnuts - 1/4 Kg" [ref=e1488]
+      - heading "Walnuts - 1/4 Kg" [level=4] [ref=e1489]
+      - paragraph [ref=e1490]: ₹ 170
+      - generic [ref=e1491]:
+        - link "–" [ref=e1492] [cursor=pointer]:
+          - /url: "#"
+        - spinbutton [ref=e1493]: "1"
+        - link "+" [ref=e1494] [cursor=pointer]:
+          - /url: "#"
+      - button "ADD TO CART" [ref=e1496] [cursor=pointer]
+  - contentinfo [ref=e1497]:
+    - paragraph [ref=e1498]:
+      - text: © 2019
+      - strong [ref=e1499]: GreenKart
+      - text: "- buy veg and fruits online"
+  - text: ₹ ₹ ₹ ₹
