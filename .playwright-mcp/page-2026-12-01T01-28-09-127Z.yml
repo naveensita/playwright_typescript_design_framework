@@ -1,0 +1,11 @@
+- generic [ref=e428]:
+  - banner [ref=e429]:
+    - generic [ref=e430]:
+      - generic [ref=e431]: GREENKART
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e432] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+  - generic [ref=e443]:
+    - text: Thank you, your order has been placed successfully You'll be redirected to
+    - link "Home" [ref=e444] [cursor=pointer]:
+      - /url: "#/"
+    - text: page shortly!!

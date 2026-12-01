@@ -1,0 +1,141 @@
+- generic [ref=e807]:
+  - banner [ref=e808]:
+    - generic [ref=e809]:
+      - generic [ref=e810]: GREENKART
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e812] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+  - generic [ref=e817]:
+    - generic [ref=e818]:
+      - generic [ref=e819]:
+        - generic [ref=e820]:
+          - generic [ref=e821]: "Page size:"
+          - combobox "Page size:" [ref=e822]:
+            - option "5"
+            - option "10" [selected]
+            - option "20"
+        - generic [ref=e823]:
+          - generic [ref=e824]: "Search:"
+          - searchbox "Search:" [ref=e825]
+      - list "Pagination" [ref=e959]:
+        - listitem [ref=e1038]:
+          - button "First" [ref=e1039] [cursor=pointer]
+        - listitem [ref=e1040]:
+          - button "Previous" [ref=e1041] [cursor=pointer]
+        - listitem [ref=e960]:
+          - button "1" [ref=e1042] [cursor=pointer]
+        - listitem [ref=e963]:
+          - button "2 (current)" [ref=e1043] [cursor=pointer]:
+            - text: "2"
+            - generic [ref=e1044]: (current)
+        - listitem:
+          - button "Next" [disabled]
+        - listitem:
+          - button "Last" [disabled]
+    - 'table "Sorted by price: ascending order" [ref=e1009]':
+      - alert [ref=e842]: "Sorted by price: ascending order"
+      - rowgroup [ref=e843]:
+        - row [ref=e1010]:
+          - 'columnheader "Veg/fruit name: activate to sort column ascending" [ref=e1011] [cursor=pointer]': Veg/fruit name
+          - 'columnheader "Price: activate to sort column descending" [ref=e1012] [cursor=pointer]': Price
+          - 'columnheader "Discount price: activate to sort column ascending" [ref=e848] [cursor=pointer]': Discount price
+      - rowgroup [ref=e849]:
+        - row [ref=e1045]:
+          - cell "Chocolate" [ref=e1046]
+          - cell "56" [ref=e1047]
+          - cell "27" [ref=e1048]
+        - row [ref=e1049]:
+          - cell "Dragon fruit" [ref=e1050]
+          - cell "58" [ref=e1051]
+          - cell "40" [ref=e1052]
+        - row [ref=e1053]:
+          - cell "Almond" [ref=e1054]
+          - cell "64" [ref=e1055]
+          - cell "60" [ref=e1056]
+        - row [ref=e1057]:
+          - cell "Apple" [ref=e1058]
+          - cell "67" [ref=e1059]
+          - cell "41" [ref=e1060]
+        - row [ref=e1061]:
+          - cell "Wheat" [ref=e1062]
+          - cell "67" [ref=e1063]
+          - cell "28" [ref=e1064]
+        - row [ref=e1065]:
+          - cell "Banana" [ref=e1066]
+          - cell "87" [ref=e1067]
+          - cell "77" [ref=e1068]
+        - row [ref=e1069]:
+          - cell "Orange" [ref=e1070]
+          - cell "88" [ref=e1071]
+          - cell "23" [ref=e1072]
+        - row [ref=e1073]:
+          - cell "Cherry" [ref=e1074]
+          - cell "93" [ref=e1075]
+          - cell "88" [ref=e1076]
+        - row [ref=e1077]:
+          - cell "Mango" [ref=e1078]
+          - cell "93" [ref=e1079]
+          - cell "53" [ref=e1080]
+  - generic [ref=e870]:
+    - generic [ref=e871]: Delivery Date
+    - generic [ref=e872]:
+      - generic [ref=e873]:
+        - generic [ref=e874]:
+          - spinbutton "--" [ref=e875]
+          - generic [ref=e876]: /
+          - spinbutton "--" [ref=e878]
+          - generic [ref=e879]: /
+          - spinbutton "----" [ref=e880]
+        - button [ref=e881] [cursor=pointer]
+        - button [active] [ref=e885] [cursor=pointer]
+      - generic [ref=e1083]:
+        - generic [ref=e1084]:
+          - button "«" [ref=e1085] [cursor=pointer]
+          - button "‹" [ref=e1086] [cursor=pointer]
+          - button "December 2026" [ref=e1087] [cursor=pointer]
+          - button "›" [ref=e1088] [cursor=pointer]
+          - button "»" [ref=e1089] [cursor=pointer]
+        - generic [ref=e1093]:
+          - generic [ref=e1094]:
+            - generic [ref=e1095]: Mon
+            - generic [ref=e1096]: Tue
+            - generic [ref=e1097]: Wed
+            - generic [ref=e1098]: Thu
+            - generic [ref=e1099]: Fri
+            - generic [ref=e1100]: Sat
+            - generic [ref=e1101]: Sun
+          - generic [ref=e1102]:
+            - button "November 30, 2026" [ref=e1103] [cursor=pointer]: "30"
+            - button "December 1, 2026" [ref=e1104] [cursor=pointer]: "1"
+            - button "December 2, 2026" [ref=e1105] [cursor=pointer]: "2"
+            - button "December 3, 2026" [ref=e1106] [cursor=pointer]: "3"
+            - button "December 4, 2026" [ref=e1107] [cursor=pointer]: "4"
+            - button "December 5, 2026" [ref=e1108] [cursor=pointer]: "5"
+            - button "December 6, 2026" [ref=e1109] [cursor=pointer]: "6"
+            - button "December 7, 2026" [ref=e1110] [cursor=pointer]: "7"
+            - button "December 8, 2026" [ref=e1111] [cursor=pointer]: "8"
+            - button "December 9, 2026" [ref=e1112] [cursor=pointer]: "9"
+            - button "December 10, 2026" [ref=e1113] [cursor=pointer]: "10"
+            - button "December 11, 2026" [ref=e1114] [cursor=pointer]: "11"
+            - button "December 12, 2026" [ref=e1115] [cursor=pointer]: "12"
+            - button "December 13, 2026" [ref=e1116] [cursor=pointer]: "13"
+            - button "December 14, 2026" [ref=e1117] [cursor=pointer]: "14"
+            - button "December 15, 2026" [ref=e1118] [cursor=pointer]: "15"
+            - button "December 16, 2026" [ref=e1119] [cursor=pointer]: "16"
+            - button "December 17, 2026" [ref=e1120] [cursor=pointer]: "17"
+            - button "December 18, 2026" [ref=e1121] [cursor=pointer]: "18"
+            - button "December 19, 2026" [ref=e1122] [cursor=pointer]: "19"
+            - button "December 20, 2026" [ref=e1123] [cursor=pointer]: "20"
+            - button "December 21, 2026" [ref=e1124] [cursor=pointer]: "21"
+            - button "December 22, 2026" [ref=e1125] [cursor=pointer]: "22"
+            - button "December 23, 2026" [ref=e1126] [cursor=pointer]: "23"
+            - button "December 24, 2026" [ref=e1127] [cursor=pointer]: "24"
+            - button "December 25, 2026" [ref=e1128] [cursor=pointer]: "25"
+            - button "December 26, 2026" [ref=e1129] [cursor=pointer]: "26"
+            - button "December 27, 2026" [ref=e1130] [cursor=pointer]: "27"
+            - button "December 28, 2026" [ref=e1131] [cursor=pointer]: "28"
+            - button "December 29, 2026" [ref=e1132] [cursor=pointer]: "29"
+            - button "December 30, 2026" [ref=e1133] [cursor=pointer]: "30"
+            - button "December 31, 2026" [ref=e1134] [cursor=pointer]: "31"
+            - button "January 1, 2027" [ref=e1135] [cursor=pointer]: "1"
+            - button "January 2, 2027" [ref=e1136] [cursor=pointer]: "2"
+            - button "January 3, 2027" [ref=e1137] [cursor=pointer]: "3"
